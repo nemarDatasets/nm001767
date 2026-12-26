@@ -7,7 +7,7 @@
     "Xie, Siying"
   ],
   "EthicsApprovals": [
-    "All procedures were approved by the ethical committee of the Freie Universit\u00e4t Berlin and conducted in accordance with the Declaration of Helsinki."
+    "All procedures were approved by the ethical committee of the Freie Universität Berlin and conducted in accordance with the Declaration of Helsinki."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/OSF.IO/YKP9W",
@@ -21,5 +21,6 @@
     }
   ],
   "HowToAcknowledge": "Please cite https://doi.org/10.17605/OSF.IO/YKP9W and https://doi.org/10.1016/j.cub.2020.04.074",
-  "Version": "1.0.1"
+  "Version": "1.0.1",
+  "DatasetDOI": "10.82901/nemar.nm001767"
 }
