@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001767-blue)](https://doi.org/10.82901/nemar.nm001767)
+
 # Visual imagery and perception share neural representations in the alpha frequency band
 
 Raw EEG from 8 of the study’s 38 participants who viewed images of 12 objects (perception) and imagined the same objects after hearing their German names (imagery), in two sessions on different days. The 16 sessions comprise 33 continuous recordings totaling 20.79 hours.
