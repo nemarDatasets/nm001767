@@ -1,0 +1,28 @@
+{
+  "sample": {
+    "Description": "Zero-based sample index of the marker"
+  },
+  "trial_type": {
+    "Description": "Object shown (perception) or cued (imagery), or an undocumented marker",
+    "Levels": {
+      "apple": "Trigger code for the object apple",
+      "carrot": "Trigger code for the object carrot",
+      "rose": "Trigger code for the object rose",
+      "butterfly": "Trigger code for the object butterfly",
+      "chicken": "Trigger code for the object chicken",
+      "sheep": "Trigger code for the object sheep",
+      "car": "Trigger code for the object car",
+      "chair": "Trigger code for the object chair",
+      "violin": "Trigger code for the object violin",
+      "ear": "Trigger code for the object ear",
+      "eye": "Trigger code for the object eye",
+      "hand": "Trigger code for the object hand",
+      "marker_88": "Trigger S 88. Its meaning is not defined in the deposit.",
+      "marker_91": "Trigger S 91. Its meaning is not defined in the deposit.",
+      "marker_92": "Trigger S 92. Its meaning is not defined in the deposit."
+    }
+  },
+  "value": {
+    "Description": "Integer stimulus trigger code from the BrainVision marker file"
+  }
+}

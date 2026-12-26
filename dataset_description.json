@@ -1,0 +1,25 @@
+{
+  "Name": "Visual imagery and perception share neural representations in the alpha frequency band",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Xie, Siying"
+  ],
+  "EthicsApprovals": [
+    "All procedures were approved by the ethical committee of the Freie Universit\u00e4t Berlin and conducted in accordance with the Declaration of Helsinki."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/OSF.IO/YKP9W",
+    "https://doi.org/10.1016/j.cub.2020.04.074"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/ykp9w",
+      "DOI": "10.17605/OSF.IO/YKP9W",
+      "Version": "2026-12-26"
+    }
+  ],
+  "HowToAcknowledge": "Please cite https://doi.org/10.17605/OSF.IO/YKP9W and https://doi.org/10.1016/j.cub.2020.04.074",
+  "Version": "1.0.0"
+}

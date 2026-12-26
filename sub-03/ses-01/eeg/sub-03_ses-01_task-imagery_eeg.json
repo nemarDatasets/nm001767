@@ -1,0 +1,27 @@
+{
+  "TaskName": "imagery",
+  "TaskDescription": "Visual imagery of objects cued by spoken German words, followed by a high/low vividness response",
+  "SamplingFrequency": 1000,
+  "PowerLineFrequency": 50,
+  "EEGReference": "Fz (online)",
+  "EEGPlacementScheme": "10-10 system",
+  "CapManufacturer": "EASYCAP",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "actiCHamp",
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 3825.98,
+  "HardwareFilters": {
+    "actiCHamp": {
+      "LowCutoff": "DC",
+      "HighCutoffHz": 280
+    }
+  },
+  "SoftwareFilters": {
+    "BrainVision Recorder software filter (as listed in the header)": {
+      "LowCutoffTimeConstantSeconds": 5.30516,
+      "HighCutoffHz": 100
+    }
+  }
+}
