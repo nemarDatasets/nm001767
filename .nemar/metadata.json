@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Visual imagery and perception share neural representations in the alpha frequency band",
-  "description": "Raw EEG recordings from 8 of 38 participants in a study of visual imagery and perception. Participants viewed images of 12 objects and, in a separate task, imagined the same objects after hearing their German names, across two sessions on different days. The 16 sessions comprise 33 continuous recordings (20.79 hours) acquired with a 63-channel actiCHamp system at 1000 Hz. The study examines shared neural representations between imagery and perception in the alpha frequency band.",
-  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier and an EASYCAP 10-10 layout (63 stored channels, 1000 Hz, online reference Fz). In the perception task each object image was shown for 500 ms, and participants pressed a button and blinked when a paper-clip catch image appeared. In the imagery task a spoken German word cued visual imagery for 2500 ms, followed by a high or low vividness rating.",
+  "description": "Raw EEG recordings from 8 of 38 participants in a study of visual perception and mental imagery. Participants viewed images of 12 objects and, in a separate task, imagined the same objects after hearing their German names, across two sessions on different days. The data were recorded with a 63-channel actiCHamp system at 1000 Hz and converted to BIDS from a partial OSF deposit.",
+  "methods_description": "EEG was recorded with a Brain Products actiCHamp amplifier and an EASYCAP 10-10 layout (63 stored channels, 1000 Hz, online reference Fz). In the perception task, each object image was shown for 500 ms, and participants pressed a button and blinked when a paper-clip catch image appeared. In the imagery task, a spoken German word cued visual imagery for 2500 ms, followed by a high/low vividness rating.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,9 @@
       "term": "object representation"
     },
     {
-      "term": "Imagery, Psychotherapy",
+      "term": "Imagination",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019018"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     }
   ],
   "related_identifiers": [
@@ -68,7 +68,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "29f0c4cff99ff5e5fbe8dbc1eb8e7dff01cff517734fa847cc47d23ee704ef00"
+  "source_hash": "13de172de5f28100f226aec1c12569431031c0ad8e1bd80f4ba4762d09895c48"
 }
