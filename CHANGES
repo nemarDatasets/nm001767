@@ -1,2 +1,5 @@
+1.0.1	2026-12-26
+	- Clarify that the eight participants contributed 16 sessions in total.
+
 1.0.0	2026-12-26
 	- Restore the 33 raw EEG recordings from eight participants in the partial deposit, with BIDS metadata, event descriptions and NeuralReport QC. Source: https://osf.io/ykp9w (10.17605/OSF.IO/YKP9W, snapshot accessed 2026-12-26).
